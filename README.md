@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://hans-rafael.dev" target="_blank">
+  <a href="https://hans-rafael.github.io" target="_blank">
   <img src="banner2.png" width="100%">
   <a>
   <img src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif?cid=ecf05e47nan1en3v6vvjkell7ggfxy9rcxiocesowx535rix&rid=giphy.gif&ct=g" alt="Coding GIF" width="400"/>
@@ -10,8 +10,8 @@
 ### Desarrollador Full Stack, UX/UI Designer y QA Tester
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://linkedin.com/in/hans-developer)
-[![Portafolio General](https://img.shields.io/badge/Portafolio_General-Web-orange?style=flat-square&logo=google-chrome)](https://hans-rafael.dev)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail)](mailto:contact@hans-rafael.dev)
+[![Portafolio General](https://img.shields.io/badge/Portafolio_General-Web-orange?style=flat-square&logo=google-chrome)](https://hans-rafael.github.io)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=flat-square&logo=gmail)](mailto:hansvekoni@gmail.com)
 
 </div>
 
@@ -63,7 +63,7 @@ Mi portafolio demuestra experiencia práctica en procesos, más allá del códig
 
 | Categoría | Enlace |
 | :--- | :--- |
-| **Portafolio Web (General)** | [Hans-Rafael](https://hans-rafael.dev/) |
+| **Portafolio Web (General)** | [Hans-Rafael](https://hans-rafael.github.io/) |
 | **Portafolio UX/UI (Diseño)** | [Ver Proyectos en Behance](https://www.behance.net/hans-rafael) |
 | **Repositorios GitHub** | [Ver todos mis Proyectos](https://github.com/Hans-Rafael?tab=repositories) |
 | **Portafolio QA (Especializado)** | [Ir al Repositorio de Proyectos QA](https://github.com/Hans-Rafael/QA-Projects) |
